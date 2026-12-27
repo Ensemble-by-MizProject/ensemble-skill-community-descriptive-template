@@ -1,0 +1,13 @@
+# Build and scan artifacts
+dist/
+reports/
+__pycache__/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
